@@ -1,27 +1,27 @@
 [
  {
   "name": "TypeScript",
-  "bytes": 37901371,
+  "bytes": 39029373,
   "color": "#3178c6"
  },
  {
   "name": "Go",
-  "bytes": 13690613,
+  "bytes": 16141802,
   "color": "#00ADD8"
  },
  {
   "name": "JavaScript",
-  "bytes": 12751621,
+  "bytes": 12965472,
   "color": "#f1e05a"
  },
  {
   "name": "Swift",
-  "bytes": 10749732,
+  "bytes": 10783795,
   "color": "#F05138"
  },
  {
   "name": "Python",
-  "bytes": 10528848,
+  "bytes": 10640177,
   "color": "#3572A5"
  },
  {
@@ -31,17 +31,17 @@
  },
  {
   "name": "Shell",
-  "bytes": 3686251,
+  "bytes": 3808738,
   "color": "#89e051"
  },
  {
   "name": "Vue",
-  "bytes": 1390960,
+  "bytes": 1414291,
   "color": "#41b883"
  },
  {
   "name": "CSS",
-  "bytes": 732956,
+  "bytes": 778584,
   "color": "#663399"
  },
  {
@@ -55,14 +55,14 @@
   "color": "#8f14e9"
  },
  {
+  "name": "Dockerfile",
+  "bytes": 31074,
+  "color": "#384d54"
+ },
+ {
   "name": "Gherkin",
   "bytes": 30135,
   "color": "#5B2063"
- },
- {
-  "name": "Dockerfile",
-  "bytes": 29435,
-  "color": "#384d54"
  },
  {
   "name": "Objective-C++",
