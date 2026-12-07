@@ -1,28 +1,28 @@
 [
  {
   "name": "TypeScript",
-  "bytes": 39654082,
+  "bytes": 39657565,
   "color": "#3178c6"
  },
  {
   "name": "Go",
-  "bytes": 16358731,
+  "bytes": 18172593,
   "color": "#00ADD8"
  },
  {
   "name": "JavaScript",
-  "bytes": 13022211,
+  "bytes": 13054243,
   "color": "#f1e05a"
  },
  {
-  "name": "Python",
-  "bytes": 10815127,
-  "color": "#3572A5"
+  "name": "Swift",
+  "bytes": 11155350,
+  "color": "#F05138"
  },
  {
-  "name": "Swift",
-  "bytes": 10647115,
-  "color": "#F05138"
+  "name": "Python",
+  "bytes": 10826890,
+  "color": "#3572A5"
  },
  {
   "name": "GDScript",
@@ -31,7 +31,7 @@
  },
  {
   "name": "Shell",
-  "bytes": 3844141,
+  "bytes": 3895571,
   "color": "#89e051"
  },
  {
@@ -56,7 +56,7 @@
  },
  {
   "name": "Dockerfile",
-  "bytes": 31283,
+  "bytes": 31548,
   "color": "#384d54"
  },
  {
@@ -108,6 +108,11 @@
   "name": "Awk",
   "bytes": 2412,
   "color": "#c30e9b"
+ },
+ {
+  "name": "Groovy",
+  "bytes": 1536,
+  "color": "#4298b8"
  },
  {
   "name": "Lua",
