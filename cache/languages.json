@@ -1,17 +1,17 @@
 [
  {
   "name": "TypeScript",
-  "bytes": 39657565,
+  "bytes": 39784918,
   "color": "#3178c6"
  },
  {
   "name": "Go",
-  "bytes": 18172593,
+  "bytes": 18331650,
   "color": "#00ADD8"
  },
  {
   "name": "JavaScript",
-  "bytes": 13054243,
+  "bytes": 13063976,
   "color": "#f1e05a"
  },
  {
@@ -36,7 +36,7 @@
  },
  {
   "name": "Vue",
-  "bytes": 1434583,
+  "bytes": 1434679,
   "color": "#41b883"
  },
  {
@@ -56,7 +56,7 @@
  },
  {
   "name": "Dockerfile",
-  "bytes": 31548,
+  "bytes": 31620,
   "color": "#384d54"
  },
  {
