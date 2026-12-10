@@ -1,17 +1,17 @@
 [
  {
   "name": "TypeScript",
-  "bytes": 39803744,
+  "bytes": 39806060,
   "color": "#3178c6"
  },
  {
   "name": "Go",
-  "bytes": 18436839,
+  "bytes": 18728201,
   "color": "#00ADD8"
  },
  {
   "name": "JavaScript",
-  "bytes": 13066092,
+  "bytes": 13066709,
   "color": "#f1e05a"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "name": "Python",
-  "bytes": 10826890,
+  "bytes": 10834525,
   "color": "#3572A5"
  },
  {
