@@ -1,27 +1,27 @@
 [
  {
   "name": "TypeScript",
-  "bytes": 44140040,
+  "bytes": 44286966,
   "color": "#3178c6"
  },
  {
   "name": "Go",
-  "bytes": 18927987,
+  "bytes": 19229412,
   "color": "#00ADD8"
  },
  {
   "name": "JavaScript",
-  "bytes": 13072722,
+  "bytes": 13079400,
   "color": "#f1e05a"
  },
  {
   "name": "Swift",
-  "bytes": 11374350,
+  "bytes": 11496004,
   "color": "#F05138"
  },
  {
   "name": "Python",
-  "bytes": 10834489,
+  "bytes": 10842214,
   "color": "#3572A5"
  },
  {
@@ -31,7 +31,7 @@
  },
  {
   "name": "Shell",
-  "bytes": 3885047,
+  "bytes": 3894861,
   "color": "#89e051"
  },
  {
