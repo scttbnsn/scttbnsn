@@ -1,7 +1,7 @@
 [
  {
   "name": "TypeScript",
-  "bytes": 44816296,
+  "bytes": 45072364,
   "color": "#3178c6"
  },
  {
@@ -10,18 +10,13 @@
   "color": "#00ADD8"
  },
  {
-  "name": "JavaScript",
-  "bytes": 13079478,
-  "color": "#f1e05a"
- },
- {
   "name": "Swift",
-  "bytes": 11496004,
+  "bytes": 11798998,
   "color": "#F05138"
  },
  {
   "name": "Python",
-  "bytes": 10842214,
+  "bytes": 10692626,
   "color": "#3572A5"
  },
  {
@@ -30,8 +25,13 @@
   "color": "#355570"
  },
  {
+  "name": "JavaScript",
+  "bytes": 4048921,
+  "color": "#f1e05a"
+ },
+ {
   "name": "Shell",
-  "bytes": 3894861,
+  "bytes": 3890310,
   "color": "#89e051"
  },
  {
@@ -41,7 +41,7 @@
  },
  {
   "name": "CSS",
-  "bytes": 778584,
+  "bytes": 762193,
   "color": "#663399"
  },
  {
@@ -56,7 +56,7 @@
  },
  {
   "name": "Dockerfile",
-  "bytes": 31620,
+  "bytes": 30428,
   "color": "#384d54"
  },
  {
