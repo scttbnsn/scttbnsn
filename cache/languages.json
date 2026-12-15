@@ -1,7 +1,7 @@
 [
  {
   "name": "TypeScript",
-  "bytes": 45759016,
+  "bytes": 45775107,
   "color": "#3178c6"
  },
  {
@@ -20,18 +20,18 @@
   "color": "#3572A5"
  },
  {
+  "name": "JavaScript",
+  "bytes": 4154641,
+  "color": "#f1e05a"
+ },
+ {
   "name": "GDScript",
   "bytes": 4143586,
   "color": "#355570"
  },
  {
-  "name": "JavaScript",
-  "bytes": 4129549,
-  "color": "#f1e05a"
- },
- {
   "name": "Shell",
-  "bytes": 3927991,
+  "bytes": 3929373,
   "color": "#89e051"
  },
  {
