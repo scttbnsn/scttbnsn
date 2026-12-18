@@ -10,3 +10,6 @@ cache/claude_checkpoint.json
 __pycache__/
 *.pyc
 *.pyo
+
+.claude/
+.planning/

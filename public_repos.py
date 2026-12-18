@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Live star counts and the 3x3 grid data for the PUBLIC section of the card."""
+"""Live star counts and the release list of the card."""
 
 import json
 import os
@@ -10,15 +10,15 @@ CACHE_FILE = Path(__file__).parent / "cache" / "public_repos.json"
 
 # (owner/repo, category, short description)
 REPOS = [
-    ("CodesWhat/drydock", "docker", "container updates"),
-    ("CodesWhat/sockguard", "docker", "docker socket proxy"),
-    ("CodesWhat/portwing", "docker", "remote docker agent"),
-    ("CodesWhat/portkey-admin-mcp", "agents", "portkey admin MCP"),
-    ("CodesWhat/careerrat", "agents", "job-search workspace"),
-    ("scttbnsn/claudeline", "agents", "claude code statusline"),
-    ("CodesWhat/idlescreen", "macos", "ASCII screensaver"),
-    ("CodesWhat/mouthtype", "macos", "push-to-talk dictation"),
-    ("CodesWhat/dilated", "macos", "keeps Mac awake"),
+    ("CodesWhat/drydock", "docker", "Container update monitor"),
+    ("CodesWhat/sockguard", "docker", "Docker socket proxy"),
+    ("CodesWhat/portwing", "docker", "Remote Docker agent"),
+    ("CodesWhat/portkey-admin-mcp", "agents", "Portkey admin tools for MCP"),
+    ("CodesWhat/careerrat", "agents", "Job search workspace"),
+    ("scttbnsn/claudeline", "agents", "Claude Code status line"),
+    ("CodesWhat/idlescreen", "macos", "ASCII screensaver for macOS"),
+    ("CodesWhat/mouthtype", "macos", "Local push-to-talk dictation"),
+    ("CodesWhat/dilated", "macos", "Keeps your Mac awake"),
 ]
 CATEGORIES = [("docker", "DOCKER"), ("agents", "AGENTS + AI"), ("macos", "MACOS")]
 
