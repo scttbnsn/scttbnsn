@@ -38,7 +38,7 @@
 <text x="588" y="503" font-size="15" fill="#dedbd0" text-anchor="end" font-weight="normal">english, bad english, help files</text>
 <text x="48" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">47</text>
 <text x="73.5" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">repos</text>
-<text x="229" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">16,109</text>
+<text x="229" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">16,115</text>
 <text x="288.5" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">commits</text>
 <text x="472" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">7,052</text>
 <text x="523.0" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">PRs</text>
@@ -46,7 +46,7 @@
 <text x="48" y="625" font-size="13" fill="#a5a297" text-anchor="start" font-weight="normal">01</text>
 <text x="98" y="625" font-size="15" fill="#dedbd0" text-anchor="start" font-weight="bold">drydock</text>
 <text x="361" y="625" font-size="15" fill="#b4b1a6" text-anchor="start" font-weight="normal">Container update monitor</text>
-<text x="871" y="625" font-size="15" fill="#a5a297" text-anchor="end" font-weight="normal">293 *</text>
+<text x="871" y="625" font-size="15" fill="#a5a297" text-anchor="end" font-weight="normal">294 *</text>
 <text x="48" y="657" font-size="13" fill="#a5a297" text-anchor="start" font-weight="normal">02</text>
 <text x="98" y="657" font-size="15" fill="#dedbd0" text-anchor="start" font-weight="bold">sockguard</text>
 <text x="361" y="657" font-size="15" fill="#b4b1a6" text-anchor="start" font-weight="normal">Docker socket proxy</text>
