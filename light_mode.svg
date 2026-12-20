@@ -38,7 +38,7 @@
 <text x="588" y="503" font-size="15" fill="#dedbd0" text-anchor="end" font-weight="normal">english, bad english, help files</text>
 <text x="48" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">47</text>
 <text x="73.5" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">repos</text>
-<text x="229" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">16,115</text>
+<text x="229" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">16,120</text>
 <text x="288.5" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">commits</text>
 <text x="472" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">7,052</text>
 <text x="523.0" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">PRs</text>
