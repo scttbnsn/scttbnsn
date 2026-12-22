@@ -38,15 +38,15 @@
 <text x="588" y="503" font-size="15" fill="#dedbd0" text-anchor="end" font-weight="normal">english, bad english, help files</text>
 <text x="48" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">46</text>
 <text x="73.5" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">repos</text>
-<text x="229" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">16,280</text>
+<text x="229" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">16,303</text>
 <text x="288.5" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">commits</text>
-<text x="472" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">7,162</text>
+<text x="472" y="541" font-size="14" fill="#d38b56" text-anchor="start" font-weight="bold">7,183</text>
 <text x="523.0" y="541" font-size="14" fill="#a5a297" text-anchor="start" font-weight="normal">PRs</text>
 <path stroke="#68665e" d="M20 583h354m172 0h354M20 586h354m172 0h354"/><text x="460" y="589" font-size="15" fill="#d38b56" text-anchor="middle" font-weight="bold">[ RELEASES ]</text>
 <text x="48" y="625" font-size="13" fill="#a5a297" text-anchor="start" font-weight="normal">01</text>
 <text x="98" y="625" font-size="15" fill="#dedbd0" text-anchor="start" font-weight="bold">drydock</text>
 <text x="361" y="625" font-size="15" fill="#b4b1a6" text-anchor="start" font-weight="normal">Container update monitor</text>
-<text x="871" y="625" font-size="15" fill="#a5a297" text-anchor="end" font-weight="normal">295 *</text>
+<text x="871" y="625" font-size="15" fill="#a5a297" text-anchor="end" font-weight="normal">296 *</text>
 <text x="48" y="657" font-size="13" fill="#a5a297" text-anchor="start" font-weight="normal">02</text>
 <text x="98" y="657" font-size="15" fill="#dedbd0" text-anchor="start" font-weight="bold">sockguard</text>
 <text x="361" y="657" font-size="15" fill="#b4b1a6" text-anchor="start" font-weight="normal">Docker socket proxy</text>
