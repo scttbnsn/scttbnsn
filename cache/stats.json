@@ -1,44 +1,44 @@
 {
-  "timestamp": "2026-12-23T23:32:34.094379",
+  "timestamp": "2026-12-24T04:02:01.587103",
   "claude": {
-    "input_tokens": 114015638,
-    "output_tokens": 971598452,
-    "cache_creation": 7530768116,
-    "cache_read": 209419146800,
-    "total_tokens": 218035529006,
+    "input_tokens": 114017536,
+    "output_tokens": 972637528,
+    "cache_creation": 7539591092,
+    "cache_read": 209590719552,
+    "total_tokens": 218216965708,
     "sessions": 19723,
-    "messages": 1694203,
-    "cost_estimate": 315014.9379
+    "messages": 1695074,
+    "cost_estimate": 315305.931672
   },
   "token_usage": {
-    "input_tokens": 502515262,
-    "output_tokens": 1029969968,
-    "cache_creation": 7530768116,
-    "cache_read": 228299816662,
-    "total_tokens": 237363070008,
+    "input_tokens": 508477518,
+    "output_tokens": 1031009044,
+    "cache_creation": 7539591092,
+    "cache_read": 228785024686,
+    "total_tokens": 237864102340,
     "sessions": 19723,
-    "messages": 1694203,
-    "cost_estimate": 321390.23665133,
+    "messages": 1695074,
+    "cost_estimate": 321820.94064792997,
     "providers": {
       "claude": {
-        "input_tokens": 114015638,
-        "output_tokens": 971598452,
-        "cache_creation": 7530768116,
-        "cache_read": 209419146800,
-        "total_tokens": 218035529006,
+        "input_tokens": 114017536,
+        "output_tokens": 972637528,
+        "cache_creation": 7539591092,
+        "cache_read": 209590719552,
+        "total_tokens": 218216965708,
         "sessions": 19723,
-        "messages": 1694203,
-        "cost_estimate": 315014.9379
+        "messages": 1695074,
+        "cost_estimate": 315305.931672
       },
       "other": {
-        "input_tokens": 388499624,
+        "input_tokens": 394459982,
         "output_tokens": 58371516,
         "cache_creation": 0,
-        "cache_read": 18880669862,
-        "total_tokens": 19327541002,
+        "cache_read": 19194305134,
+        "total_tokens": 19647136632,
         "sessions": 0,
         "messages": 0,
-        "cost_estimate": 6375.2987513299995
+        "cost_estimate": 6515.008975929999
       }
     }
   },
@@ -49,7 +49,7 @@
     "followers": 7,
     "following": 0,
     "contributed_repos": 104,
-    "prs": 7332,
+    "prs": 7348,
     "issues": 180,
     "loc_added": 63138125,
     "loc_deleted": 56452275,
