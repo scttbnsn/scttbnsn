@@ -1,55 +1,55 @@
 {
-  "timestamp": "2026-12-25T23:31:34.822869",
+  "timestamp": "2026-12-26T04:01:59.657957",
   "claude": {
-    "input_tokens": 114056269,
-    "output_tokens": 996853300,
-    "cache_creation": 7712449271,
-    "cache_read": 213125963088,
-    "total_tokens": 221949321928,
+    "input_tokens": 114058221,
+    "output_tokens": 998204436,
+    "cache_creation": 7721145469,
+    "cache_read": 213299837456,
+    "total_tokens": 222133245582,
     "sessions": 19746,
-    "messages": 1712817,
-    "cost_estimate": 321296.61748799996
+    "messages": 1713726,
+    "cost_estimate": 321598.00743600004
   },
   "token_usage": {
-    "input_tokens": 509437196,
-    "output_tokens": 1055224816,
-    "cache_creation": 7712449271,
-    "cache_read": 232371066437,
-    "total_tokens": 241648177720,
+    "input_tokens": 510282809,
+    "output_tokens": 1056575952,
+    "cache_creation": 7721145469,
+    "cache_read": 232569075734,
+    "total_tokens": 241857079964,
     "sessions": 19746,
-    "messages": 1712817,
-    "cost_estimate": 327844.23023973,
+    "messages": 1713726,
+    "cost_estimate": 328161.33402413,
     "providers": {
       "claude": {
-        "input_tokens": 114056269,
-        "output_tokens": 996853300,
-        "cache_creation": 7712449271,
-        "cache_read": 213125963088,
-        "total_tokens": 221949321928,
+        "input_tokens": 114058221,
+        "output_tokens": 998204436,
+        "cache_creation": 7721145469,
+        "cache_read": 213299837456,
+        "total_tokens": 222133245582,
         "sessions": 19746,
-        "messages": 1712817,
-        "cost_estimate": 321296.61748799996
+        "messages": 1713726,
+        "cost_estimate": 321598.00743600004
       },
       "other": {
-        "input_tokens": 395380927,
+        "input_tokens": 396224588,
         "output_tokens": 58371516,
         "cache_creation": 0,
-        "cache_read": 19245103349,
-        "total_tokens": 19698855792,
+        "cache_read": 19269238278,
+        "total_tokens": 19723834382,
         "sessions": 0,
         "messages": 0,
-        "cost_estimate": 6547.612751729999
+        "cost_estimate": 6563.326588129999
       }
     }
   },
   "github": {
     "repos": 76,
-    "commits": 16940,
+    "commits": 16969,
     "stars": 456,
     "followers": 7,
     "following": 0,
     "contributed_repos": 104,
-    "prs": 7599,
+    "prs": 7614,
     "issues": 180,
     "loc_added": 63138125,
     "loc_deleted": 56452275,
