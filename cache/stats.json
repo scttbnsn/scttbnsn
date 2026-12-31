@@ -1,44 +1,44 @@
 {
-  "timestamp": "2026-12-29T23:31:44.723740",
+  "timestamp": "2026-12-30T23:31:46.622695",
   "claude": {
-    "input_tokens": 114112669,
-    "output_tokens": 1030039726,
-    "cache_creation": 7961758061,
-    "cache_read": 218171897952,
-    "total_tokens": 227277808408,
-    "sessions": 19859,
-    "messages": 1738770,
-    "cost_estimate": 329831.79703200003
+    "input_tokens": 114116025,
+    "output_tokens": 1031277597,
+    "cache_creation": 7973556570,
+    "cache_read": 218435060699,
+    "total_tokens": 227554010891,
+    "sessions": 19866,
+    "messages": 1740248,
+    "cost_estimate": 330250.114559
   },
   "token_usage": {
-    "input_tokens": 545876436,
-    "output_tokens": 1088411242,
-    "cache_creation": 7961758061,
-    "cache_read": 238643986718,
-    "total_tokens": 248240032457,
-    "sessions": 19859,
-    "messages": 1738770,
-    "cost_estimate": 336908.31514283,
+    "input_tokens": 549458794,
+    "output_tokens": 1089649113,
+    "cache_creation": 7973556570,
+    "cache_read": 238988728707,
+    "total_tokens": 248601393184,
+    "sessions": 19866,
+    "messages": 1740248,
+    "cost_estimate": 337355.19015713,
     "providers": {
       "claude": {
-        "input_tokens": 114112669,
-        "output_tokens": 1030039726,
-        "cache_creation": 7961758061,
-        "cache_read": 218171897952,
-        "total_tokens": 227277808408,
-        "sessions": 19859,
-        "messages": 1738770,
-        "cost_estimate": 329831.79703200003
+        "input_tokens": 114116025,
+        "output_tokens": 1031277597,
+        "cache_creation": 7973556570,
+        "cache_read": 218435060699,
+        "total_tokens": 227554010891,
+        "sessions": 19866,
+        "messages": 1740248,
+        "cost_estimate": 330250.114559
       },
       "other": {
-        "input_tokens": 431763767,
+        "input_tokens": 435342769,
         "output_tokens": 58371516,
         "cache_creation": 0,
-        "cache_read": 20472088766,
-        "total_tokens": 20962224049,
+        "cache_read": 20553668008,
+        "total_tokens": 21047382293,
         "sessions": 0,
         "messages": 0,
-        "cost_estimate": 7076.518110830002
+        "cost_estimate": 7105.075598129999
       }
     }
   },
