@@ -46,7 +46,7 @@
 <text x="48" y="625" font-size="13" fill="#a5a297" text-anchor="start" font-weight="normal">01</text>
 <text x="98" y="625" font-size="15" fill="#dedbd0" text-anchor="start" font-weight="bold">drydock</text>
 <text x="361" y="625" font-size="15" fill="#b4b1a6" text-anchor="start" font-weight="normal">Container update monitor</text>
-<text x="871" y="625" font-size="15" fill="#a5a297" text-anchor="end" font-weight="normal">302 *</text>
+<text x="871" y="625" font-size="15" fill="#a5a297" text-anchor="end" font-weight="normal">303 *</text>
 <text x="48" y="657" font-size="13" fill="#a5a297" text-anchor="start" font-weight="normal">02</text>
 <text x="98" y="657" font-size="15" fill="#dedbd0" text-anchor="start" font-weight="bold">sockguard</text>
 <text x="361" y="657" font-size="15" fill="#b4b1a6" text-anchor="start" font-weight="normal">Docker socket proxy</text>
