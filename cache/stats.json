@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T23:31:49.322580",
+  "timestamp": "2027-01-01T04:02:06.915483",
   "claude": {
     "input_tokens": 114116025,
     "output_tokens": 1031277597,
@@ -11,14 +11,14 @@
     "cost_estimate": 330250.114559
   },
   "token_usage": {
-    "input_tokens": 559957287,
+    "input_tokens": 576320025,
     "output_tokens": 1089649113,
     "cache_creation": 7973556570,
-    "cache_read": 239489507339,
-    "total_tokens": 249112670309,
+    "cache_read": 240235563103,
+    "total_tokens": 249875088811,
     "sessions": 19867,
     "messages": 1740250,
-    "cost_estimate": 337529.56657653,
+    "cost_estimate": 337865.71164133004,
     "providers": {
       "claude": {
         "input_tokens": 114116025,
@@ -31,25 +31,25 @@
         "cost_estimate": 330250.114559
       },
       "other": {
-        "input_tokens": 445841262,
+        "input_tokens": 462204000,
         "output_tokens": 58371516,
         "cache_creation": 0,
-        "cache_read": 21054446640,
-        "total_tokens": 21558659418,
+        "cache_read": 21800502404,
+        "total_tokens": 22321077920,
         "sessions": 0,
         "messages": 0,
-        "cost_estimate": 7279.452017530004
+        "cost_estimate": 7615.597082330003
       }
     }
   },
   "github": {
     "repos": 77,
-    "commits": 17699,
+    "commits": 17716,
     "stars": 462,
     "followers": 9,
     "following": 0,
     "contributed_repos": 104,
-    "prs": 7927,
+    "prs": 7939,
     "issues": 180,
     "loc_added": 63138125,
     "loc_deleted": 56452275,
