@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-02T04:08:39.311374",
+  "timestamp": "2027-01-01T23:31:46.552860",
   "claude": {
     "input_tokens": 114116025,
     "output_tokens": 1031277597,
     "cache_creation": 7973556570,
     "cache_read": 218435060699,
     "total_tokens": 227554010891,
-    "sessions": 19867,
-    "messages": 1740250,
+    "sessions": 19868,
+    "messages": 1740253,
     "cost_estimate": 330250.114559
   },
   "token_usage": {
@@ -16,8 +16,8 @@
     "cache_creation": 7973556570,
     "cache_read": 240235563103,
     "total_tokens": 249875088811,
-    "sessions": 19867,
-    "messages": 1740250,
+    "sessions": 19868,
+    "messages": 1740253,
     "cost_estimate": 337865.71164133004,
     "providers": {
       "claude": {
@@ -26,8 +26,8 @@
         "cache_creation": 7973556570,
         "cache_read": 218435060699,
         "total_tokens": 227554010891,
-        "sessions": 19867,
-        "messages": 1740250,
+        "sessions": 19868,
+        "messages": 1740253,
         "cost_estimate": 330250.114559
       },
       "other": {
